@@ -11,3 +11,5 @@ http://www.expertphp.in/article/create-restful-api-using-laravel-5-with-resource
 https://metricloop.com/blog/how-to-let-your-laravel-eloquent-models-find-themselves?utm_source=learninglaravel.net
 
 https://quorrajs.org/
+
+https://github.com/crocodic-studio/crudbooster
