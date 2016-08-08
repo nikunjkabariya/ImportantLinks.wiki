@@ -13,3 +13,6 @@ https://metricloop.com/blog/how-to-let-your-laravel-eloquent-models-find-themsel
 https://quorrajs.org/
 
 https://github.com/crocodic-studio/crudbooster
+
+Helper laravel - custom facade
+http://www.expertphp.in/article/how-to-create-custom-facade-in-laravel-52?utm_source=learninglaravel.net
