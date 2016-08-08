@@ -2,6 +2,8 @@ https://scotch.io/tutorials/creating-a-laravel-404-page-using-custom-exception-h
 
 https://scotch.io/tag/laravel
 
+http://justlaravel.com/cryptography-encryption-hashing/?utm_source=learninglaravel.net
+
 http://learninglaravel.net/cheatsheet/
 
 http://www.expertphp.in/article/create-restful-api-using-laravel-5-with-resourceful-routes-example
