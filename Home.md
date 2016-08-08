@@ -1,3 +1,5 @@
+http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
+
 https://scotch.io/tutorials/creating-a-laravel-404-page-using-custom-exception-handlers?utm_source=learninglaravel.net
 
 https://scotch.io/tag/laravel
@@ -16,3 +18,8 @@ https://github.com/crocodic-studio/crudbooster
 
 Helper laravel - custom facade
 http://www.expertphp.in/article/how-to-create-custom-facade-in-laravel-52?utm_source=learninglaravel.net
+
+http://learninglaravel.net/laravel-generator-get-your-apis-and-admin-panel-ready-in-minutes
+
+https://github.com/infyomlabs
+
