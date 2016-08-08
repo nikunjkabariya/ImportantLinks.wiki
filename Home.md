@@ -1,0 +1,11 @@
+https://scotch.io/tutorials/creating-a-laravel-404-page-using-custom-exception-handlers?utm_source=learninglaravel.net
+
+https://scotch.io/tag/laravel
+
+http://learninglaravel.net/cheatsheet/
+
+http://www.expertphp.in/article/create-restful-api-using-laravel-5-with-resourceful-routes-example
+
+https://metricloop.com/blog/how-to-let-your-laravel-eloquent-models-find-themselves?utm_source=learninglaravel.net
+
+https://quorrajs.org/
