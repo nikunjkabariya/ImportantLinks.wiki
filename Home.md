@@ -4,6 +4,8 @@ http://justlaravel.com/custom-authentication-laravel/
 
 https://scotch.io/tutorials/creating-a-laravel-404-page-using-custom-exception-handlers?utm_source=learninglaravel.net
 
+http://learninglaravel.net/cascade-delete-restore-when-using-softdeletes
+
 https://scotch.io/tag/laravel
 
 http://justlaravel.com/cryptography-encryption-hashing/?utm_source=learninglaravel.net
