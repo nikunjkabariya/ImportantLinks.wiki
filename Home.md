@@ -1,5 +1,7 @@
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
 
+http://justlaravel.com/custom-authentication-laravel/
+
 https://scotch.io/tutorials/creating-a-laravel-404-page-using-custom-exception-handlers?utm_source=learninglaravel.net
 
 https://scotch.io/tag/laravel
