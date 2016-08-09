@@ -14,6 +14,9 @@ https://www.dunebook.com/how-to-track-your-visitors-stats-in-laravel/   Track vi
 https://www.dunebook.com/easily-develop-a-ecommerce-website-with-laravel/     ecommerce laravel help for db table
 
 
+https://www.dunebook.com/how-to-generate-sitemap-in-laravel      SITEMAP generate
+
+
 https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter system
 https://laracademy.co/series/newsletter-widget        Newsletter widget
 
