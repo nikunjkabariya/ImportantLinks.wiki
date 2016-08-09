@@ -14,7 +14,11 @@ http://laravel-recipes.com/
 https://github.com/nikunjkabariya/Laravel-Excel  importing and exporting Excel and CSV files for Laravel with the power of PHPExcel
 
 
-https://www.cloudways.com/blog/use-recaptcha-laravel-forms-validation/      Google ReCaptcha + Laravel
+Google ReCaptcha + Laravel
+
+https://github.com/ARCANEDEV/noCAPTCHA
+https://www.cloudways.com/blog/use-recaptcha-laravel-forms-validation/      
+
 
 
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
