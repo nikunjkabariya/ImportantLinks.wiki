@@ -11,6 +11,9 @@ http://laravel-tricks.com/
 http://laravel-recipes.com/
 
 
+https://www.cloudways.com/blog/use-recaptcha-laravel-forms-validation/      Google ReCaptcha + Laravel
+
+
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
 
 http://justlaravel.com/custom-authentication-laravel/
