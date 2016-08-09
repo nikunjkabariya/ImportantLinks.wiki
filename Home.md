@@ -15,6 +15,7 @@ https://www.dunebook.com/easily-develop-a-ecommerce-website-with-laravel/     ec
 
 
 https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter system
+https://laracademy.co/series/newsletter-widget        Newsletter widget
 
 https://www.dunebook.com/complete-guide-for-building-restful-apis-in-laravel-5-2/6/   REST API
 
