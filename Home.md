@@ -2,6 +2,8 @@ http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explai
 
 http://justlaravel.com/custom-authentication-laravel/
 
+https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter system
+
 http://learninglaravel.net/server-monitoring-for-laravel-apps
 https://github.com/nikunjkabariya/laravel-server-monitor
 
