@@ -6,6 +6,9 @@ for PHP
 https://github.com/ziadoz/awesome-php
 
 
+https://spatie.be/opensource/laravel     Useful laravel package
+
+
 http://laravel-tricks.com/
 
 http://laravel-recipes.com/
