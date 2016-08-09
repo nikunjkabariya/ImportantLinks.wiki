@@ -45,7 +45,11 @@ https://www.dunebook.com/how-to-generate-sitemap-in-laravel      SITEMAP generat
 
 
 https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter system
+
 https://laracademy.co/series/newsletter-widget        Newsletter widget
+
+https://github.com/spatie/laravel-newsletter      Newsletter system
+
 
 https://www.dunebook.com/complete-guide-for-building-restful-apis-in-laravel-5-2/6/   REST API
 
