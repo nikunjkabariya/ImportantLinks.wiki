@@ -1,6 +1,7 @@
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
 
 http://justlaravel.com/custom-authentication-laravel/
+https://www.dunebook.com/easily-add-cdn-support-for-your-laravel-app    CDN support add to laravel
 https://www.dunebook.com/how-to-track-your-visitors-stats-in-laravel/   Track visitor stats
 https://www.dunebook.com/easily-develop-a-ecommerce-website-with-laravel/     ecommerce laravel help for db table
 https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter system
