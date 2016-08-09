@@ -2,6 +2,9 @@ list of awesome bookmarks, packages, tutorials, videos and other cool resources 
 https://github.com/chiraggude/awesome-laravel
 
 
+for PHP
+https://github.com/ziadoz/awesome-php
+
 
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
 
