@@ -4,6 +4,8 @@ http://justlaravel.com/custom-authentication-laravel/
 
 https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter system
 
+https://www.dunebook.com/complete-guide-for-building-restful-apis-in-laravel-5-2/6/   REST API
+
 http://learninglaravel.net/server-monitoring-for-laravel-apps
 https://github.com/nikunjkabariya/laravel-server-monitor
 
