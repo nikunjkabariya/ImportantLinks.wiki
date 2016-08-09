@@ -6,6 +6,11 @@ for PHP
 https://github.com/ziadoz/awesome-php
 
 
+http://laravel-tricks.com/
+
+http://laravel-recipes.com/
+
+
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
 
 http://justlaravel.com/custom-authentication-laravel/
