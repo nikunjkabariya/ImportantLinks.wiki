@@ -1,3 +1,8 @@
+list of awesome bookmarks, packages, tutorials, videos and other cool resources from the Laravel ecosystem.
+https://github.com/chiraggude/awesome-laravel
+
+
+
 http://learninglaravel.net/user-email-verification-for-laravel-5    Chart explain
 
 http://justlaravel.com/custom-authentication-laravel/
