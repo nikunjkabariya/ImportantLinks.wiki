@@ -18,6 +18,11 @@ https://www.dunebook.com/create-a-newsletter-platform-in-laravel/   Newsletter s
 
 https://www.dunebook.com/complete-guide-for-building-restful-apis-in-laravel-5-2/6/   REST API
 
+
+https://laracademy.co/series/invoice-system    Laravel Invoice System
+
+
+
 http://learninglaravel.net/server-monitoring-for-laravel-apps
 https://github.com/nikunjkabariya/laravel-server-monitor
 
@@ -45,4 +50,3 @@ http://www.expertphp.in/article/how-to-create-custom-facade-in-laravel-52?utm_so
 http://learninglaravel.net/laravel-generator-get-your-apis-and-admin-panel-ready-in-minutes
 
 https://github.com/infyomlabs
-
