@@ -7,6 +7,7 @@ https://github.com/ziadoz/awesome-php
 
 
 https://spatie.be/opensource/laravel     Useful laravel package
+https://murze.be/
 
 
 http://laravel-tricks.com/
