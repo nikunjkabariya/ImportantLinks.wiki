@@ -88,4 +88,8 @@ http://www.expertphp.in/article/how-to-create-custom-facade-in-laravel-52?utm_so
 
 http://learninglaravel.net/laravel-generator-get-your-apis-and-admin-panel-ready-in-minutes
 
+
+https://github.com/barryvdh/laravel-translation-manager   laravel translation 
+
+
 https://github.com/infyomlabs
