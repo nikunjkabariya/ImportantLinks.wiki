@@ -11,6 +11,7 @@ https://github.com/ziadoz/awesome-php
 
 
 https://spatie.be/opensource/laravel     Useful laravel package
+https://spatie.be/en/opensource/laravel
 https://murze.be/
 
 
