@@ -94,3 +94,8 @@ https://github.com/barryvdh/laravel-translation-manager   laravel translation
 
 
 https://github.com/infyomlabs
+
+
+
+Jaxon for Laravel: Laravel plugin to call PHP classes from with AJAX = dynamic bootstrap modal
+http://www.phpclasses.org/package/9868-PHP-Laravel-plugin-to-call-PHP-classes-from-with-AJAX.html#view_files
