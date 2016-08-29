@@ -2,6 +2,11 @@ Laravel creator blog    http://taylorotwell.com/
 
 
 
+Secure tunnels to localhost
+”I want to expose a local server behind a NAT or firewall to the internet.”
+https://ngrok.com/docs
+
+
 list of awesome bookmarks, packages, tutorials, videos and other cool resources from the Laravel ecosystem.
 https://github.com/chiraggude/awesome-laravel
 
