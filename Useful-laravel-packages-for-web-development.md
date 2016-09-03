@@ -1,3 +1,6 @@
+MongoDB laravel
+https://github.com/jenssegers/laravel-mongodb
+
 PHP-ML - Machine Learning library for PHP
 https://github.com/php-ai/php-ml
 
@@ -16,4 +19,41 @@ https://github.com/sleimanx2/plastic
 PHP & Laravel Packages Starter. NextPack is a PHP & Laravel Packages Starter, (Designed to help building high quality PHP Packages faster).
 https://github.com/nextpack/nextpack
 
+Writing modular applications with laravel-modules
+https://nicolaswidart.com/blog/writing-modular-applications-with-laravel-modules
+
+Laravel Stats Tracker
+https://github.com/antonioribeiro/tracker
+
+Log activity inside your Laravel app
+https://github.com/spatie/laravel-activitylog
+
+Examples of using each Illuminate component in non-Laravel applications
+https://github.com/mattstauffer/Torch
+
+
+
+
+
+
+Laravel enthu. http://laraveldaily.com/15-most-important-laravel-people-to-follow-online/
+
+https://jenssegers.com/
+https://mattstauffer.co/
+https://github.com/mattstauffer
+
+https://twitter.com/Mahmoud_Zalt  
+http://zalt.me/  
+https://www.peopleperhour.com/freelancer/mahmoud/zalt/senior-web-developer-laravel-exper/1192311
+
+http://taylorotwell.com/
+https://twitter.com/jeffrey_way  http://laracasts.com/
+https://ericlbarnes.com/
+
+https://murze.be/
+http://daylerees.com/
+
+
+
+http://devmarketer.io/
 
