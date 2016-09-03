@@ -9,6 +9,7 @@ http://shippingdocker.com/
 https://packagist.org/search/?tags=laravel
 http://packalyst.com/
 
+Carbon datetime  http://carbon.nesbot.com/
 
 PHP-ML - Machine Learning library for PHP
 https://github.com/php-ai/php-ml
@@ -61,7 +62,6 @@ https://ericlbarnes.com/
 
 https://murze.be/
 http://daylerees.com/
-
 
 
 http://devmarketer.io/   how to host laravel app on server
