@@ -5,6 +5,7 @@ Like Laravel Homestead but for Docker instead of Vagrant.
 https://github.com/LaraDock/laradock
 http://shippingdocker.com/
 
+https://github.com/Vinelab/cdn  CDN
 
 https://packagist.org/search/?tags=laravel
 http://packalyst.com/
