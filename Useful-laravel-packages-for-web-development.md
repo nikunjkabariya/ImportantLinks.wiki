@@ -62,6 +62,8 @@ https://github.com/mattstauffer
 https://twitter.com/Mahmoud_Zalt  
 http://zalt.me/  
 https://www.peopleperhour.com/freelancer/mahmoud/zalt/senior-web-developer-laravel-exper/1192311
+https://docs.google.com/document/d/1eGYpUb8lj3c1og6CUXBavGdtXOOXmMxLVOnIXYaKsT4/edit   resume
+
 
 http://taylorotwell.com/
 https://twitter.com/jeffrey_way  http://laracasts.com/
