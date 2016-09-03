@@ -7,6 +7,11 @@ http://shippingdocker.com/
 
 https://github.com/Vinelab/cdn  CDN
 
+A Starter providing everything to build a modern API, with PHP and Laravel 5
+API centric web/mob app
+https://github.com/mahmoudz/hello-api
+https://hello-api.readme.io/
+
 https://packagist.org/search/?tags=laravel
 http://packalyst.com/
 
