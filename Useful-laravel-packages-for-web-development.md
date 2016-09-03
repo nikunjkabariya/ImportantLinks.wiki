@@ -29,8 +29,9 @@ https://github.com/sleimanx2/plastic
 PHP & Laravel Packages Starter. NextPack is a PHP & Laravel Packages Starter, (Designed to help building high quality PHP Packages faster).
 https://github.com/nextpack/nextpack
 
-Writing modular applications with laravel-modules
+**Writing modular applications with laravel-modules**
 https://nicolaswidart.com/blog/writing-modular-applications-with-laravel-modules
+https://github.com/nWidart/laravel-modules
 
 Laravel Stats Tracker
 https://github.com/antonioribeiro/tracker
