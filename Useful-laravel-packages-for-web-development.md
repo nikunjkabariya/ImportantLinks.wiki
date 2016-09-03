@@ -1,6 +1,10 @@
 MongoDB laravel
 https://github.com/jenssegers/laravel-mongodb
 
+Like Laravel Homestead but for Docker instead of Vagrant.
+https://github.com/LaraDock/laradock
+http://shippingdocker.com/
+
 PHP-ML - Machine Learning library for PHP
 https://github.com/php-ai/php-ml
 
@@ -55,5 +59,7 @@ http://daylerees.com/
 
 
 
-http://devmarketer.io/
+http://devmarketer.io/   how to host laravel app on server
 
+---
+https://medium.com/successful-it-projects
