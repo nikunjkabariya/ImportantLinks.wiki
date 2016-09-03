@@ -1,5 +1,10 @@
 Laravel creator blog    http://taylorotwell.com/
 
+http://www.laravelbestpractices.com/
+
+
+Design patterns used in laravel
+https://www.dunebook.com/brief-overview-of-design-patterns-used-in-laravel
 
 
 Secure tunnels to localhost
