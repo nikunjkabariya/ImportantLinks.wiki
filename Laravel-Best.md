@@ -2,6 +2,11 @@ https://www.toptal.com/laravel/why-i-decided-to-embrace-laravel
 
 https://www.toptal.com/laravel
 
+
+Design patterns used in laravel
+https://www.dunebook.com/brief-overview-of-design-patterns-used-in-laravel/
+
+
 https://www.toptal.com/qa/how-to-write-testable-code-and-why-it-matters
 
 
