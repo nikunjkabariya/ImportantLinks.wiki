@@ -1,4 +1,12 @@
- What is Framework?PHP is a most scripting language from the last few years because of pre-build flexibility, ease-of-use structure code that allows you to spend more time on creating an actual website instead of spending time on repetitive code.
+https://www.toptal.com/laravel/why-i-decided-to-embrace-laravel
+
+https://www.toptal.com/laravel
+
+https://www.toptal.com/qa/how-to-write-testable-code-and-why-it-matters
+
+
+
+What is Framework?PHP is a most scripting language from the last few years because of pre-build flexibility, ease-of-use structure code that allows you to spend more time on creating an actual website instead of spending time on repetitive code.
 
 After reviewing Google trend comparisons, there are no doubts to say that laravel become most popular PHP framework of 2016.List of frameworks available for application development, but how laravel is different. We can better understand to laravel by personal uses. Now, some best features and specification about laravel, so we would say Loudly laravel is the best framework.Routing System: With Laravel, we can easily approach to routing. The route can be triggered in the application with good flexibility and control. To match the URL.Basic Routing SyntexRoute::get('foo', function () 
 {
