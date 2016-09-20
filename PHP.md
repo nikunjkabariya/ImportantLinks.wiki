@@ -1,3 +1,5 @@
+https://github.com/ziadoz/awesome-php  Very useful PHP knowledgebase
+
 https://w3techs.com
 
 https://www.technotification.com/2016/07/interesting-facts-about-php.html
