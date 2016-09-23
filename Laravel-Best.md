@@ -1,3 +1,7 @@
+Test case in laravel - phpunit
+https://semaphoreci.com/community/tutorials/getting-started-with-phpunit-in-laravel
+
+
 https://www.toptal.com/laravel/why-i-decided-to-embrace-laravel
 
 https://www.toptal.com/laravel
