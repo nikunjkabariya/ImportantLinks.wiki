@@ -3,6 +3,8 @@ https://semaphoreci.com/community/tutorials/getting-started-with-phpunit-in-lara
 
 https://laravel.com/docs/5.2/testing
 
+Realtime app using laravel nodejs ng redis
+https://angular.jsnews.io/bigdata-data-build-a-realtime-app-using-laravel-nodejs-angularjs-and-redis-jav/
 
 https://www.toptal.com/laravel/why-i-decided-to-embrace-laravel
 
