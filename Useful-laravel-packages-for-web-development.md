@@ -1,3 +1,5 @@
+SMS - OTP  https://codeforgeek.com/2017/01/mobile-number-verification-using-laravel/
+
 https://www.dunebook.com/5-best-open-source-project-built-using-laravel/
 
 LARAVEL BEST FRAMEWORK 2016
