@@ -1,3 +1,7 @@
+**Add Multilingual Support to Eloquent**
+ https://laravel-news.com/how-to-add-multilingual-support-to-eloquent
+ https://github.com/dimsav/laravel-translatable
+
 SMS - OTP  https://codeforgeek.com/2017/01/mobile-number-verification-using-laravel/
 
 https://www.dunebook.com/5-best-open-source-project-built-using-laravel/
