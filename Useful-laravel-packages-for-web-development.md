@@ -1,3 +1,9 @@
+
+**Laravel 5.3 LTS Cheat Sheet**
+
+https://htmlpreview.github.io/?https://github.com/mclxly/laravel5-cheatsheet/blob/master/index.html
+
+
 **Add Multilingual Support to Eloquent**
  https://laravel-news.com/how-to-add-multilingual-support-to-eloquent
  https://github.com/dimsav/laravel-translatable
