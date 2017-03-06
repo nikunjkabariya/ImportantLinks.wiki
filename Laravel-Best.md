@@ -1,3 +1,16 @@
+
+Role management in Laravel 5
+https://github.com/Mission-4/cinnamon-role
+
+
+Country, State, Timezone and currency database
+https://github.com/nikunjkabariya/countries
+
+
+Laravel Multisite
+https://github.com/appstract/laravel-multisite
+
+
 Test case in laravel - phpunit
 https://semaphoreci.com/community/tutorials/getting-started-with-phpunit-in-laravel
 
