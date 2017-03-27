@@ -3,6 +3,9 @@ Role management in Laravel 5
 https://github.com/Mission-4/cinnamon-role
 
 
+Laravel API: REST API with Lumen
+https://github.com/hasib32/rest-api-with-lumen
+
 Country, State, Timezone and currency database
 https://github.com/nikunjkabariya/countries
 
